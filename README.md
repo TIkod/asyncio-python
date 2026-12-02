@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TIkod/Tikod/main/ticode-logo.svg" alt="TICode" width="600">
+</p>
+
 # Полное руководство по asyncio в Python
 
 > Образовательный репозиторий подготовлен командой [TICode](https://ticode.online/) для студентов и всех желающих освоить асинхронное программирование на Python.
